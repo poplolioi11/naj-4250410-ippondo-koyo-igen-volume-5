@@ -1,0 +1,16 @@
+# 《一本堂行餘醫言卷之五》v0.2.1 定點校記
+
+**v0.2.1** · [GitHub](https://github.com/poplolioi11/naj-4250410-ippondo-koyo-igen-volume-5/releases/tag/v0.2.1) · [前版 v0.2.0](https://doi.org/10.5281/zenodo.24404471) · [系列 DOI](https://doi.org/10.5281/zenodo.24404272) · [定點校記](ERRATA.md) · [逐項資料](errata.json)
+
+曲宸宇（Chu, Chen-Yu，GitHub 帳號 poplolioi11）整理。本版由 AI 在已知舊讀與候選字的情況下，對照底本原圖覆核 2 處，改錄 2 字。前版校記保留當時的判讀。本輪未重校全書，未經真人或專家審定。
+
+This targeted AI review examined 2 positions with prior proposals visible and revised 2 readings. The scope of transcription is unchanged. Earlier logs document their own editions. Human and expert verification remain outstanding.
+
+|編號|單元|起點|前讀|候選|本版|處置|依據|
+|---|---|---:|---|---|---|---|---|
+|E01|f50-l-e01|11|蹺|躁|躁|採改|小註左行「悸」上可見足旁，右邊三口下接木，改讀「躁」。 [原圖](https://www.digital.archives.go.jp/api/content/item/da12/C102547914400/iiif/M2018051815142837079_0050.jp2/full/2500,/0/native.jpg)|
+|E02|f53-l-c04|20|卽|即|即|採改|欄末字左上平起，下部折筆向右，未見皀頂撇，取「即」形。 [原圖](https://www.digital.archives.go.jp/api/content/item/da12/C102547914700/iiif/M2018051815142837079_0053.jp2/full/2500,/0/native.jpg)|
+
+單元編號依原圖順序、書面及項次排列。以 f04-l-e01 為例，代表第 4 幅左面第一項附記。r 為右面，s 為單面，c 為正文欄，e 為附記。附記請對照 JSON 的 extras 及 TXT 行首位置標籤。起點依單元完整字串中的 Unicode 碼點從零計，包括標點、分行符及換行。逐項檔另列主檔陣列索引與近似影像範圍。未決項另列於 errata.json 的 retained，請併讀原疑字資料。原圖未隨包散布。權利依 [LICENSE.md](LICENSE.md) 辦理。
+
+

@@ -1,0 +1,61 @@
+{
+  "version": "0.2.1",
+  "base_version": "0.2.0",
+  "base_version_doi": "10.5281/zenodo.24404471",
+  "base_archive_sha256": "edceba59b9126aeb9a75bfeffa6cde2db988bd4c8c8f8bcef2047221e706e2d7",
+  "concept_doi": "10.5281/zenodo.24404272",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Non-blind, targeted AI reinspection of the listed image regions with earlier proposals visible. No new whole-volume review, human verification or expert review.",
+  "position_convention": "Zero-based Unicode codepoint spans in each JSON text string, end excluded. JSON arrays are zero-based. Each bbox is an approximate area [left,top,right,bottom] in pixels from the top left of the cited source at image_size.",
+  "entries": [
+    {
+      "id": "E01",
+      "unit": "f50-l-e01",
+      "json_path": "pages[49].sides[1].extras[0].text",
+      "start": 11,
+      "end": 12,
+      "before": "蹺",
+      "after": "躁",
+      "candidate": "躁",
+      "decision": "採改",
+      "reason": "小註左行「悸」上可見足旁，右邊三口下接木，改讀「躁」。",
+      "source_image": "https://www.digital.archives.go.jp/api/content/item/da12/C102547914400/iiif/M2018051815142837079_0050.jp2/full/2500,/0/native.jpg",
+      "image_sha256": "47f93ab3204b042c69a2ef63ba00478f3c28893303d0b47b52962c43d238ca0f",
+      "image_size": [
+        2500,
+        1758
+      ],
+      "bbox": [
+        596,
+        1209,
+        696,
+        1532
+      ]
+    },
+    {
+      "id": "E02",
+      "unit": "f53-l-c04",
+      "json_path": "pages[52].sides[1].columns[3].text",
+      "start": 20,
+      "end": 21,
+      "before": "卽",
+      "after": "即",
+      "candidate": "即",
+      "decision": "採改",
+      "reason": "欄末字左上平起，下部折筆向右，未見皀頂撇，取「即」形。",
+      "source_image": "https://www.digital.archives.go.jp/api/content/item/da12/C102547914700/iiif/M2018051815142837079_0053.jp2/full/2500,/0/native.jpg",
+      "image_sha256": "9fea822e43eac6317092aaa34edd8222fa2a821eb890c0b50217b261d484766c",
+      "image_size": [
+        2500,
+        1758
+      ],
+      "bbox": [
+        700,
+        330,
+        800,
+        1543
+      ]
+    }
+  ],
+  "retained": []
+}
